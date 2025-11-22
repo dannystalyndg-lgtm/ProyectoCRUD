@@ -1,0 +1,58 @@
+<ContentPage
+    x:Class="ProyectoCRUD.VistaActualizarEliminar"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    BackgroundColor="White">
+
+    <ScrollView>
+        <VerticalStackLayout
+            Padding="30"
+            Spacing="15"
+            VerticalOptions="Center">
+
+            <Label Text="Actualizar / Eliminar"
+                   HorizontalOptions="Center"
+                   FontSize="22"
+                   FontAttributes="Bold"
+                   TextColor="Black"/>
+
+            <Entry x:Name="txtId"
+                   Placeholder="1"
+                   Keyboard="Numeric"
+                   BackgroundColor="White"
+                   HeightRequest="45"/>
+
+            <Entry x:Name="txtNombre"
+                   Placeholder="Renato"
+                   BackgroundColor="White"
+                   HeightRequest="45"/>
+
+            <Entry x:Name="txtCiudad"
+                   Placeholder="Toasa"
+                   BackgroundColor="White"
+                   HeightRequest="45"/>
+
+            <Entry x:Name="txtEdad"
+                   Placeholder="50"
+                   Keyboard="Numeric"
+                   BackgroundColor="White"
+                   HeightRequest="45"/>
+
+            <Button Text="Actualizar"
+                    BackgroundColor="#5A2DFF"
+                    TextColor="White"
+                    HeightRequest="50"
+                    CornerRadius="10"
+                    Clicked="btnActualizar_Clicked"/>
+
+            <Button Text="Eliminar"
+                    BackgroundColor="#5A2DFF"
+                    TextColor="White"
+                    HeightRequest="50"
+                    CornerRadius="10"
+                    Clicked="btnEliminar_Clicked"/>
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>
